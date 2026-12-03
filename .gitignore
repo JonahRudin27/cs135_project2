@@ -1,0 +1,12 @@
+# Large image data (over GitHub's 100MB limit) - get from the course repo
+*.npz
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
